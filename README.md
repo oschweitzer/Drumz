@@ -21,7 +21,7 @@ Browsers block audio until you interact with the page, so the kit appears after 
 
 ## Develop
 
-Requires Node.js 20.19 or later.
+Requires Node.js 22.12 or later (Node 20 is end-of-life, and Vitest 5 needs 22.12+).
 
 ```bash
 npm install
